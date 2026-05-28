@@ -1,0 +1,18 @@
+{
+    "short_name": "Socomepcl", // Nombre corto de la aplicación, usado cuando se muestra en la pantalla de inicio o en áreas con espacio limitado.
+    "name": "Socomepcl - Inventario Stock", // Nombre completo de la aplicación, se muestra en instalaciones y otras interfaces completas.
+    "icons":[
+        {
+            "src":"uploads/logo-1752243876.png", // Ruta a la imagen del ícono de la aplicación.
+            "sizes":"192x192", // Tamaño del ícono en píxeles.
+            "type":"image/png" // Tipo de archivo del ícono.
+        }
+    ],
+    "start_url":"/index.php", // URL de inicio de la aplicación cuando se abre desde el icono.
+    "scope":"/",
+    "display": "standalone", // Modo de visualización, "standalone" hace que se comporte como una app nativa sin barra de navegador.
+    "background_color": "#F5F5F8", // Color de fondo para la pantalla de carga y cuando no se especifica un color de fondo en el CSS.
+    "theme_color": "#F5F5F8", // Color del tema de la aplicación, afecta a la barra de herramientas del navegador y otros elementos de UI.
+    "orientation": "portrait", // Orientación preferida de la aplicación, en este caso, vertical.
+    "categories": ["account","business"] // Categorías de la aplicación para clasificarla en tiendas de aplicaciones y motores de búsqueda.
+}

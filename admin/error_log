@@ -1,0 +1,4 @@
+[02-Oct-2025 12:42:42 America/Santiago] PHP Warning:  Undefined variable $nombreCarga in /home4/twdinventario/public_html/sms/admin/purchase_order/procesar.php on line 164
+[02-Oct-2025 12:42:42 America/Santiago] PHP Warning:  Undefined variable $insertados in /home4/twdinventario/public_html/sms/admin/purchase_order/procesar.php on line 168
+[02-Oct-2025 12:42:42 America/Santiago] PHP Warning:  Undefined variable $actualizados in /home4/twdinventario/public_html/sms/admin/purchase_order/procesar.php on line 170
+[02-Oct-2025 12:42:42 America/Santiago] PHP Warning:  Undefined variable $total in /home4/twdinventario/public_html/sms/admin/purchase_order/procesar.php on line 172

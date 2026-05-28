@@ -1,0 +1,216 @@
+[02-Oct-2025 12:09:56 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home4/twdinventario/public_html/sms/classes/Master.php on line 79
+[02-Oct-2025 12:09:56 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home4/twdinventario/public_html/sms/classes/Master.php:79
+Stack trace:
+#0 /home4/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#1 {main}
+  thrown in /home4/twdinventario/public_html/sms/classes/Master.php on line 79
+[02-Oct-2025 12:39:44 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home4/twdinventario/public_html/sms/classes/Master.php on line 79
+[02-Oct-2025 12:39:44 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home4/twdinventario/public_html/sms/classes/Master.php:79
+Stack trace:
+#0 /home4/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#1 {main}
+  thrown in /home4/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:18 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:18 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/sms/classes/Master.php:79
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:45 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:45 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/sms/classes/Master.php:79
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:46 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:46 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/sms/classes/Master.php:79
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:56 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 18:48:56 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/sms/classes/Master.php:79
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 79
+[29-Nov-2025 19:17:48 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vaso erdinger 32
+' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:17:53 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vaso erdinger 32
+' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:18:01 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vaso erdinger 32' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:18:24 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vaso erdinger 32' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:18:29 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vaso erdinger' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:18:53 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vasoerdinger' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:18:59 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Erdinger' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:20:28 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near 'Vaso erdinger 32' WHERE cm_id = 4 ' )' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:180
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(180): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 180
+[29-Nov-2025 19:53:58 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:02:14 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:08:41 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:08:41 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:08:41 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:08:51 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:08:51 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:08:51 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:09:11 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:09:11 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:09:11 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:09:35 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:09:35 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:09:35 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:09:38 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:09:38 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:09:38 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:09:57 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:09:57 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:09:57 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:10:16 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:10:16 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:10:16 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:11:52 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:11:53 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:11:53 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:22:57 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:22:57 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:22:57 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[29-Nov-2025 20:29:48 America/Santiago] PHP Warning:  Undefined array key "remarks" in /home2/twdinventario/public_html/sms/classes/Master.php on line 80
+[29-Nov-2025 20:29:48 America/Santiago] PHP Warning:  Undefined variable $detalle in /home2/twdinventario/public_html/sms/classes/Master.php on line 173
+[29-Nov-2025 20:29:48 America/Santiago] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '= '' WHERE cm_id = 4' at line 1 in /home2/twdinventario/public_html/sms/classes/Master.php:178
+Stack trace:
+#0 /home2/twdinventario/public_html/sms/classes/Master.php(178): mysqli->query()
+#1 /home2/twdinventario/public_html/sms/classes/Master.php(276): Master->save_inv()
+#2 {main}
+  thrown in /home2/twdinventario/public_html/sms/classes/Master.php on line 178
+[09-Dec-2025 12:14:15 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:14:15 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:23:37 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:23:37 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:23:40 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:23:40 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:23:42 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:23:42 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:25:15 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:25:15 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:25:23 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:25:23 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:25:33 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:25:33 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:45:20 America/Santiago] PHP Warning:  Undefined array key "item_id" in /home2/twdinventario/public_html/classes/Master.php on line 82
+[09-Dec-2025 12:45:20 America/Santiago] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home2/twdinventario/public_html/classes/Master.php:82
+Stack trace:
+#0 /home2/twdinventario/public_html/classes/Master.php(300): Master->save_inv()
+#1 {main}
+  thrown in /home2/twdinventario/public_html/classes/Master.php on line 82
